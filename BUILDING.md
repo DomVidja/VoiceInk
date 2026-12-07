@@ -33,6 +33,8 @@ make local LOCAL_CODESIGN_IDENTITY=-
 
 Local builds do not include iCloud dictionary sync or automatic updates. Ad-hoc builds may require macOS permissions again after rebuilding.
 
+
+When building directly with `xcodebuild`, pass `VOICEINK_WHISPER_XCFRAMEWORK="/path/to/whisper.xcframework"` to reuse a framework outside `~/VoiceInk-Dependencies`.
 ## Other Commands
 
 - `make check` — verify required tools
